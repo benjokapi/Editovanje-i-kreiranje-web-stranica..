@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Creative Studio | Video Editing & Web Design</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* Pozadina */
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%,#0066ff33,transparent 30%),
+radial-gradient(circle at 80% 40%,#ff00ff33,transparent 30%),
+radial-gradient(circle at 50% 90%,#00ffee22,transparent 30%);
+z-index:-1;
+animation:bg 10s infinite alternate;
+}
+
+@keyframes bg{
+100%{
+filter:hue-rotate(70deg);
+}
+}
+
+/* Navigacija */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(12px);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:800;
+color:#00e5ff;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+margin-left:25px;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00e5ff;
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+
+}
+
+.hero h1{
+
+font-size:65px;
+
+}
+
+.hero span{
+
+color:#00e5ff;
+
+}
+
+.hero p{
+
+max-width:800px;
+margin:25px auto;
+line-height:1.8;
+font-size:19px;
+opacity:.9;
+
+}
+
+.buttons{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:18px 40px;
+border-radius:50px;
+background:#00bfff;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+box-shadow:0 0 25px #00bfff;
+
+}
+
+.btn:hover{
+
+transform:translateY(-6px);
+box-shadow:0 0 40px cyan;
+
+}
+
+.btn2{
+
+background:#ff0077;
+box-shadow:0 0 25px #ff0077;
+
+}
+
+/* Sekcije */
+
+section{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.06);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 25px #00bfff;
+
+}
+
+.card h2{
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+}
+
+.portfolio{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.work{
+
+height:220px;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+background:linear-gradient(45deg,#00bfff,#6a00ff);
+transition:.4s;
+
+}
+
+.work:hover{
+
+transform:scale(1.05);
+
+}
+
+.review{
+
+text-align:center;
+font-style:italic;
+font-size:18px;
+
+}
+
+/* Kontakt */
+
+.contact{
+
+text-align:center;
+
+}
+
+.contact p{
+
+margin:20px auto;
+max-width:700px;
+line-height:1.8;
+
+}
+
+.instagram{
+
+display:inline-block;
+margin-top:30px;
+padding:20px 45px;
+background:linear-gradient(45deg,#833ab4,#fd1d1d,#fcb045);
+border-radius:60px;
+color:white;
+font-weight:bold;
+text-decoration:none;
+transition:.4s;
+box-shadow:0 0 25px hotpink;
+
+}
+
+.instagram:hover{
+
+transform:scale(1.08);
+
+}
+
+footer{
+
+padding:40px;
+text-align:center;
+opacity:.7;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Creative Studio</div>
+
+<div>
+
+<a href="#usluge">Usluge</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#kontakt">Kontakt</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Profesionalni <span>Video Editing</span><br>i Izrada Web Stranica</h1>
+
+<p>
+
+Pretvaram vaše ideje u profesionalne video projekte i moderne web stranice koje privlače pažnju i ostavljaju snažan prvi utisak.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn" href="#kontakt">Kontakt</a>
+
+<a class="btn btn2" href="#portfolio">Portfolio</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="usluge">
+
+<h1 class="title">Moje usluge</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🎬 Video Editing</h2>
+
+<p>
+
+• YouTube videi<br>
+• TikTok i Reels<br>
+• Reklame<br>
+• Color Grading<br>
+• Cinematic efekti<br>
+• Motion Graphics<br>
+• Tranzicije<br>
+• Profesionalni zvuk
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌐 Web Design</h2>
+
+<p>
+
+• Moderne web stranice<br>
+• Responsive dizajn<br>
+• Animacije<br>
+• Landing stranice<br>
+• Portfolio stranice<br>
+• Brza izrada<br>
+• SEO optimizacija
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>⭐ Zašto izabrati mene?</h2>
+
+<p>
+
+✔ Moderan dizajn<br>
+✔ Brza izrada<br>
+✔ Kvalitetna komunikacija<br>
+✔ Pristupačne cijene<br>
+✔ Profesionalan pristup
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h1 class="title">Portfolio</h1>
+
+<div class="portfolio">
+
+<div class="work">🎬 Video 1</div>
+
+<div class="work">🌐 Web 1</div>
+
+<div class="work">🎥 Video 2</div>
+
+<div class="work">💻 Web 2</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Recenzije</h1>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐<br><br>
+
+"Odlična komunikacija i vrhunski kvalitet. Web stranica je izgledala bolje nego što sam očekivao."
+
+</div>
+
+</section>
+
+<section id="kontakt" class="contact">
+
+<h1 class="title">Kontakt</h1>
+
+<p>
+
+Ako želite profesionalnu montažu videa ili modernu web stranicu, slobodno mi se javite putem Instagrama. Odgovaram u najkraćem mogućem roku.
+
+</p>
+
+<a class="instagram" target="_blank"
+href="https://instagram.com/@WEB.DIZAJNER.VIDEO.EDITOR">
+
+📱 Pošalji poruku na Instagram
+
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Creative Studio
+
+</footer>
+
+</body>
+</html>
